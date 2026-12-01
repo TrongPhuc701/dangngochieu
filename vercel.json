@@ -3,7 +3,12 @@
   "redirects": [
     {
       "source": "/profile.html",
-      "destination": "/khoahocfoodapp/profile.html",
+      "destination": "/profile/",
+      "permanent": true
+    },
+    {
+      "source": "/khoahocfoodapp/profile.html",
+      "destination": "/profile/",
       "permanent": true
     },
     {
@@ -85,6 +90,12 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/profile/",
+      "destination": "/khoahocfoodapp/profile.html"
     }
   ]
 }
