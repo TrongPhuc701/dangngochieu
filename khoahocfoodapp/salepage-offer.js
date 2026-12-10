@@ -1,6 +1,11 @@
-/* Offer confirmed by owner: 599,000 VND through 31 Dec 2026 (Vietnam time), then 799,000 VND. */
+/* Ưu đãi Combo 3 khóa 699.000đ đến 23:59:59 ngày 31/12/2026 (giờ Việt Nam).
+   Sau hạn (anh Hiếu chốt 10/12/2026): KHÔNG còn combo, quay về giá lẻ từng khóa
+   (199.000đ · 1.399.000đ · 49.000đ). Chữ thay thế nằm trong thuộc tính data-after của từng chỗ trên trang;
+   [data-offer-only] bị ẩn; giá lẻ <s class="retail"> bỏ gạch (CSS html.offer-over). Bản 599K cũ: salepage-offer-backup-599k.js */
 (() => {
   const deadline = Date.parse('2027-01-01T00:00:00+07:00');
+  const EXPIRED_SHORT = '';
+  const EXPIRED_PRICE = 'giá lẻ từng khóa';
   let lastExpired;
   function renderOffer() {
     const remaining = Math.max(0, deadline - Date.now());
@@ -13,14 +18,23 @@
     if (expired === lastExpired) return;
     lastExpired = expired;
     const set = (selector, text) => document.querySelectorAll(selector).forEach(el => { el.textContent = text; });
-    set('[data-offer-short]', expired ? '799K' : '599K');
-    set('[data-offer-inline], [data-offer-price]', expired ? '799.000đ' : '599.000đ');
-    set('[data-offer-tag]', expired ? 'HỌC PHÍ HIỆN TẠI' : 'ƯU ĐÃI ĐẾN HẾT 31/12/2026');
-    set('[data-offer-label]', expired ? 'ƯU ĐÃI 599K ĐÃ KẾT THÚC' : 'THỜI GIAN CÒN LẠI CỦA ƯU ĐÃI');
-    set('[data-offer-next]', expired ? 'Học phí 799.000đ áp dụng từ 01/01/2027.' : 'Từ 01/01/2027, mức phí tăng lên 799.000đ.');
-    set('[data-offer-ribbon]', expired ? 'Kiến Trúc Menu Food App 5 Flow+ · HỌC PHÍ 799.000Đ' : 'HỌC PHÍ ƯU ĐÃI 599.000Đ · ĐẾN HẾT 31.12.2026');
-    document.querySelectorAll('[data-offer-saving], .deal-timer').forEach(el => { el.hidden = expired; });
-    document.title = `Kiến Trúc Menu Food App 5 Flow+ — ${expired ? '799K' : 'Ưu đãi 599K'} | Đặng Ngọc Hiếu`;
+    set('[data-offer-short]', expired ? EXPIRED_SHORT : '699K');
+    set('[data-offer-inline], [data-offer-price]', expired ? EXPIRED_PRICE : '699.000đ');
+    set('[data-offer-tag]', expired ? 'ƯU ĐÃI COMBO ĐÃ KẾT THÚC' : 'ƯU ĐÃI COMBO ĐẾN 23:59 NGÀY 31/12/2026');
+    set('[data-offer-next]', expired ? 'Ưu đãi combo 699K đã kết thúc.' : 'Giá lẻ 3 khóa 1.647.000đ · tiết kiệm 948.000đ.');
+    set('[data-offer-ribbon]', expired ? 'ƯU ĐÃI COMBO 699K ĐÃ KẾT THÚC · HIỆN MUA LẺ TỪNG KHÓA' : 'COMBO 3 KHÓA 699K · ƯU ĐÃI ĐẾN 31/12');
+    document.querySelectorAll('[data-offer-saving], [data-offer-only], .deal-timer').forEach(el => { el.hidden = expired; });
+    document.querySelectorAll('[data-offer-ended]').forEach(el => { el.hidden = !expired; });
+    document.querySelectorAll('[data-after]').forEach(el => {
+      if (el.dataset.before === undefined) el.dataset.before = el.innerHTML;
+      el.innerHTML = expired ? el.dataset.after : el.dataset.before;
+    });
+    document.querySelectorAll('[data-after-value]').forEach(el => {
+      if (el.dataset.beforeValue === undefined) el.dataset.beforeValue = el.value;
+      el.value = expired ? el.dataset.afterValue : el.dataset.beforeValue;
+    });
+    document.documentElement.classList.toggle('offer-over', expired);
+    document.title = expired ? '3 khóa FoodApp · 53 bài · Học phí từng khóa | Đặng Ngọc Hiếu' : 'Combo 3 khóa FoodApp · 53 bài · Ưu đãi 699K | Đặng Ngọc Hiếu';
   }
   renderOffer();
   window.setInterval(renderOffer, 1000);

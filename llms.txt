@@ -1,6 +1,6 @@
 # Đặng Ngọc Hiếu
 
-> Tối ưu menu, giá, combo và setup gian hàng GrabFood, ShopeeFood cho chủ quán F&B. Có khóa tự học, khám quán qua Zoom, dọn lại menu, tối ưu menu và đồng hành 1:1.
+> Tối ưu menu, giá, combo và gian hàng GrabFood, ShopeeFood cho chủ quán F&B: khóa tự học, khám quán qua Zoom, dọn lại menu và đồng hành 1:1.
 
 Website của Đặng Ngọc Hiếu, chuyên gia tối ưu menu và vận hành FoodApp cho chủ quán F&B vừa và nhỏ tại Việt Nam. Giá gói là giá tham khảo, chốt trước khi thanh toán. Không cam kết tăng đơn hay doanh thu cố định.
 
@@ -26,7 +26,7 @@ Website của Đặng Ngọc Hiếu, chuyên gia tối ưu menu và vận hành 
 
 ## Bài kiến thức
 
-- [Kiến trúc menu FoodApp: phương pháp 5 Flow+ cho GrabFood, ShopeeFood](https://www.dangngochieu.vn/kien-thuc/kien-truc-menu-foodapp-5-cua-mua/): Kiến trúc menu FoodApp theo 5 Flow+: THẤY, HIỂU, CHỌN, THÊM, CHỐT và vòng QUAY LẠI. Cách tự soát menu GrabFood, ShopeeFood theo đường khách quyết định mua, kèm kinh tế từng đơn.
+- [Kiến trúc menu FoodApp: phương pháp 5 Flow+ cho GrabFood, ShopeeFood](https://www.dangngochieu.vn/kien-thuc/kien-truc-menu-foodapp-5-cua-mua/): Kiến trúc menu FoodApp theo 5 Flow+: THẤY, HIỂU, CHỌN, THÊM, CHỐT và vòng QUAY LẠI. Cách tự soát menu GrabFood, ShopeeFood theo đường khách quyết định mua.
 - [Chiết khấu GrabFood, ShopeeFood: chủ quán cần biết gì để tính giá sau chiết khấu](https://www.dangngochieu.vn/kien-thuc/chiet-khau-grabfood-shopeefood-chu-quan-can-biet/): Chiết khấu GrabFood bao nhiêu %, phí ShopeeFood ra sao và cách tính giá sau chiết khấu để biết mỗi đơn quán còn lại bao nhiêu. Có nguồn chính thức.
 - [Cách đăng ký GrabFood, ShopeeFood: hồ sơ cần chuẩn bị và các bước thực hiện](https://www.dangngochieu.vn/kien-thuc/ho-so-dang-ky-grabfood-shopeefood/): Cách đăng ký GrabFood và đăng ký ShopeeFood cho quán mới: hồ sơ cần chuẩn bị, các bước trên ứng dụng, thời gian duyệt và khoản phí khi vào nền tảng.
 - [Cách tối ưu menu GrabFood, ShopeeFood: sắp món, ảnh, mô tả và combo](https://www.dangngochieu.vn/kien-thuc/cach-toi-uu-menu-grabfood-shopeefood/): Cách tối ưu menu GrabFood và ShopeeFood: sắp nhóm món, ảnh, mô tả, combo và kiểm tra từng món theo lãi góp. Không hứa tăng đơn, chỉ nói cách làm.
