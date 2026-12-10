@@ -591,3 +591,35 @@ h1,h2,h3{text-wrap:balance}
 @media (max-width:760px){.sale-new .fc-bar i{height:calc(var(--h) * 1px) !important}}
 .sale-new .fc-bar small{font-weight:700;white-space:nowrap}
 .sale-new .fc-bar.is-now small{color:#FFE500}
+/* 10/12/2026 tối: khối doanh thu chỉ còn 3 ảnh xếp bậc thang tăng dần (Huy: không ghi cột mốc) */
+.sale-new .flex-case{display:block;padding:32px 36px 26px}
+.sale-new .fc-stairs{display:grid;grid-template-columns:minmax(0,.78fr) 40px minmax(0,.9fr) 40px minmax(0,1.12fr);align-items:end;margin-top:22px}
+.sale-new .fc-s{display:block;border-radius:14px;overflow:hidden;background:#fff;border:2px solid #ffffff40;transition:transform .2s ease}
+.sale-new .fc-s:hover{transform:translateY(-3px)}
+.sale-new .fc-s img{display:block;width:100%;height:auto}
+.sale-new .fc-s1{margin-bottom:0}
+.sale-new .fc-s2{margin-bottom:120px}
+.sale-new .fc-s3{border:3px solid #FFE500}
+.sale-new .fc-arrow{align-self:end;height:40px;margin-bottom:var(--mb,40px);background:no-repeat center/26px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFE500' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E")}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(2){--mb:60px}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(4){--mb:190px}
+.sale-new .fc-note{margin-top:18px}
+@media (max-width:760px){
+.sale-new .flex-case{padding:22px 16px 18px}
+.sale-new .fc-stairs{grid-template-columns:minmax(0,1fr) 22px minmax(0,1.1fr);grid-template-rows:auto auto;row-gap:10px;margin-top:16px}
+.sale-new .fc-s{border-radius:10px}
+.sale-new .fc-s2{margin-bottom:34px}
+.sale-new .fc-stairs .fc-arrow{background-size:18px;height:22px}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(2){--mb:24px}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(4){grid-column:1 / -1;justify-self:center;margin:0;transform:rotate(45deg);--mb:0}
+.sale-new .fc-s3{grid-column:1 / -1}
+}
+/* mũi tên to hơn, đặt giữa hai bậc */
+.sale-new .fc-arrow{height:44px;background-size:34px}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(1){--mb:90px}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(2){--mb:230px}
+@media (max-width:760px){
+.sale-new .fc-stairs .fc-arrow{height:24px;background-size:20px}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(1){--mb:40px}
+.sale-new .fc-stairs .fc-arrow:nth-of-type(2){grid-column:1 / -1;justify-self:center;width:40px;height:30px;margin:0;transform:rotate(135deg);--mb:0}
+}
