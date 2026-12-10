@@ -532,3 +532,7 @@ h1,h2,h3{text-wrap:balance}
 .sale-new .hero-trust img{width:56px;height:56px;object-position:50% 40%}
 @media (max-width:480px){.sale-new #hero h1.hero-h1{font-size:clamp(26px,8vw,32px)}}
 .sale-new .slim-ribbon .rc i{font-size:0 !important;width:4px;height:12px;margin:0 1px;transform:none;background:radial-gradient(circle,#FFE500 1.4px,transparent 1.8px) 50% 0/4px 6px repeat-y}
+/* 10/12/2026: tiêu đề kiểu A (Huy chọn) — chữ hoa không ép, đậm 800, dòng thưa; cỡ chữ tự khớp bề ngang cột */
+.sale-new .hero-copy{container-type:inline-size}
+.sale-new #hero h1.hero-h1{font-weight:800;letter-spacing:0;line-height:1.42;font-size:27px;font-size:min(44px,calc(100cqi / 12.3));margin:0 0 22px}
+.sale-new #hero h1.hero-h1 span,.sale-new #hero h1.hero-h1 em{display:block;white-space:nowrap}
