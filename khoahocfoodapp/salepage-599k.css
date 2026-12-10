@@ -589,3 +589,5 @@ h1,h2,h3{text-wrap:balance}
 .sale-new .fc-bar small{margin:0;padding-top:8px;border-top:1px solid #ffffff2e}
 .sale-new .fc-proof{margin-top:18px}
 @media (max-width:760px){.sale-new .fc-bar i{height:calc(var(--h) * 1px) !important}}
+.sale-new .fc-bar small{font-weight:700;white-space:nowrap}
+.sale-new .fc-bar.is-now small{color:#FFE500}
