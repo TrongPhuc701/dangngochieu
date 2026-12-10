@@ -34,7 +34,7 @@
       el.value = expired ? el.dataset.afterValue : el.dataset.beforeValue;
     });
     document.documentElement.classList.toggle('offer-over', expired);
-    document.title = expired ? '3 khóa FoodApp · 53 bài · Học phí từng khóa | Đặng Ngọc Hiếu' : 'Combo 3 khóa FoodApp · 53 bài · Ưu đãi 699K | Đặng Ngọc Hiếu';
+    document.title = expired ? '3 khóa FoodApp · 56 bài · Học phí từng khóa | Đặng Ngọc Hiếu' : 'Combo 3 khóa FoodApp · 56 bài · Ưu đãi 699K | Đặng Ngọc Hiếu';
   }
   renderOffer();
   window.setInterval(renderOffer, 1000);
