@@ -554,3 +554,38 @@ h1,h2,h3{text-wrap:balance}
 }
 @media (min-width:700px){.sale-new .slim-ribbon .rc-stack,.sale-new .slim-ribbon .rc,.sale-new .slim-ribbon .rc-stack small{margin:0 !important}}
 @media (min-width:700px){.sale-new .slim-ribbon .rc i{width:8px;background:radial-gradient(circle,#FFE500 1.5px,transparent 1.9px) 50% 6px/4px 4px no-repeat,radial-gradient(circle,#FFE500 1.5px,transparent 1.9px) 50% 12px/4px 4px no-repeat !important}}
+/* 10/12/2026: khối "cùng một quán 330 → 452 → 720 triệu" nổi bật (thay hàng ẩn trong "xem thêm") */
+.sale-new .flex-case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;margin:36px 0 8px;padding:36px;background:#0A3A24;color:#F8F3E6;border-radius:20px}
+.sale-new .fc-eyebrow{margin:0;font-size:12px;font-weight:800;letter-spacing:.06em;color:#FFE500}
+.sale-new .fc-big{margin:10px 0 6px;font-size:clamp(38px,5.4vw,62px);font-weight:800;line-height:1.05;color:#FFE500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sale-new .fc-sub{margin:0;font-size:15px;color:#cfe0d5}
+.sale-new .fc-bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end;height:190px;margin:28px 0 20px;padding-bottom:0;border-bottom:1px solid #ffffff2e}
+.sale-new .fc-bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;text-align:center}
+.sale-new .fc-bar b{font-size:18px;font-weight:800;margin-bottom:6px;font-variant-numeric:tabular-nums;color:#F8F3E6}
+.sale-new .fc-bar i{display:block;height:calc((100% - 56px) * var(--h) / 100%);height:calc(var(--h) * 1.34px);min-height:24px;border-radius:8px 8px 0 0;background:#ffffff26}
+.sale-new .fc-bar small{order:3;font-size:12px;color:#cfe0d5;padding:8px 0 0;margin-bottom:-28px}
+.sale-new .fc-bar.is-now b{color:#FFE500;font-size:22px}
+.sale-new .fc-bar.is-now i{background:#FFE500}
+.sale-new .fc-proof{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:40px}
+.sale-new .fc-proof a{display:block;border-radius:10px;overflow:hidden;background:#fff}
+.sale-new .fc-proof img{display:block;width:100%;height:auto}
+.sale-new .fc-note{margin:14px 0 0;font-size:12px;line-height:1.5;color:#a9c2b3}
+.sale-new .fc-phone{position:relative;display:block;border:3px solid #FFE500;border-radius:18px;overflow:hidden;background:#fff}
+.sale-new .fc-phone img{display:block;width:100%;height:auto}
+.sale-new .fc-phone span{position:absolute;right:10px;bottom:10px;padding:6px 10px;border-radius:8px;background:#0A3A24;color:#F8F3E6;font-size:12px;font-weight:700}
+@media (max-width:760px){
+.sale-new .flex-case{grid-template-columns:1fr;gap:22px;padding:22px 18px;margin-top:28px}
+.sale-new .fc-big{font-size:clamp(34px,10.5vw,44px)}
+.sale-new .fc-sub{font-size:14px}
+.sale-new .fc-bars{height:160px;gap:12px;margin-top:22px}
+.sale-new .fc-bar i{height:calc(var(--h) * 1.04px)}
+.sale-new .fc-bar b{font-size:16px}.sale-new .fc-bar.is-now b{font-size:19px}
+.sale-new .fc-phone{order:2}
+}
+/* cột cao theo đúng tỉ lệ 330 : 452 : 720 */
+.sale-new .fc-bars{height:auto;border-bottom:0}
+.sale-new .fc-bar{height:auto}
+.sale-new .fc-bar i{height:calc(var(--h) * 1.3px) !important;min-height:0}
+.sale-new .fc-bar small{margin:0;padding-top:8px;border-top:1px solid #ffffff2e}
+.sale-new .fc-proof{margin-top:18px}
+@media (max-width:760px){.sale-new .fc-bar i{height:calc(var(--h) * 1px) !important}}
