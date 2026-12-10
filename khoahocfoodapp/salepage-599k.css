@@ -518,3 +518,17 @@ html.offer-over .sale-new .combo-price-list s.retail { color:inherit; opacity:1;
 .m-sticky div s{font-size:12px}
 .sale-new .ref-outcome small,.sale-new .combo-tag{font-size:11px}
 h1,h2,h3{text-wrap:balance}
+
+/* 10/12/2026 chiều: đếm ngược 1 hàng thẳng, tiêu đề 3 dòng đều, ảnh tròn rõ mặt */
+.sale-new .slim-ribbon p{gap:10px;line-height:1.2}
+.sale-new .slim-ribbon .rc-stack{flex-direction:row;align-items:center;gap:8px}
+.sale-new .slim-ribbon .rc-stack small{font-size:12px;font-weight:700;letter-spacing:0;color:#cfe0d5}
+.sale-new .slim-ribbon .rc{align-items:center;gap:2px}
+.sale-new .slim-ribbon .ribbon-days .rc b{min-width:24px;padding:2px 4px !important;font-size:12px !important;line-height:1.3 !important;border-radius:4px;font-variant-numeric:tabular-nums}
+.sale-new .slim-ribbon .rc i{display:inline-block;width:6px;text-align:center;font-size:14px !important;line-height:1;color:#FFE500;opacity:1;animation:none;transform:translateY(-1px)}
+.sale-new #hero h1.hero-h1{text-wrap:wrap}
+.sale-new #hero h1.hero-h1 span,.sale-new #hero h1.hero-h1 em{display:block}
+@media (min-width:768px){.sale-new #hero h1.hero-h1 span,.sale-new #hero h1.hero-h1 em{white-space:nowrap}}
+.sale-new .hero-trust img{width:56px;height:56px;object-position:50% 40%}
+@media (max-width:480px){.sale-new #hero h1.hero-h1{font-size:clamp(26px,8vw,32px)}}
+.sale-new .slim-ribbon .rc i{font-size:0 !important;width:4px;height:12px;margin:0 1px;transform:none;background:radial-gradient(circle,#FFE500 1.4px,transparent 1.8px) 50% 0/4px 6px repeat-y}
