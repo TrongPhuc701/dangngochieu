@@ -1,5 +1,3 @@
 User-Agent: *
-Allow: /
+Disallow: /
 
-Host: https://dangngochieu.vn
-Sitemap: https://dangngochieu.vn/sitemap.xml
