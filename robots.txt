@@ -1,3 +1,16 @@
 User-Agent: *
-Disallow: /
+Allow: /
 
+User-Agent: Googlebot
+User-Agent: Google-Extended
+User-Agent: Bingbot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: GPTBot
+User-Agent: PerplexityBot
+User-Agent: ClaudeBot
+User-Agent: Applebot-Extended
+Allow: /
+
+Host: https://www.dangngochieu.vn
+Sitemap: https://www.dangngochieu.vn/sitemap.xml

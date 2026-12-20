@@ -1,0 +1,161 @@
+# Hồ sơ đầy đủ: Đặng Ngọc Hiếu — Tối ưu gian hàng, menu và lợi nhuận FoodApp
+
+Website chính thức: https://www.dangngochieu.vn/
+Trang học trực tuyến: https://edu.dangngochieu.vn/
+Kênh YouTube chính thức: https://www.youtube.com/@dangngochieu35
+
+## 1. Giới thiệu chuyên gia & Nguyên tắc làm việc
+
+- **Đặng Ngọc Hiếu** là nhà đào tạo và tư vấn chuyên về tối ưu gian hàng, kiến trúc menu (phương pháp **5 Flow+**), định giá bán và lợi nhuận cho chủ quán F&B trên các nền tảng giao đồ ăn tại Việt Nam (GrabFood, ShopeeFood, beFood, Xanh SM Ngon).
+- **Kinh nghiệm thực tế:** 8 năm vận hành chuỗi 9 chi nhánh ẩm thực/trái cây văn phòng trên ứng dụng giao đồ ăn; hơn 1.452 học viên các khóa học video; đồng hành 1:1 cùng chủ quán F&B tại nhiều tỉnh thành.
+- **Nguyên tắc minh bạch:** Mọi quyết định về menu, combo và giá bán dựa trên số liệu thật của chính quán. Giá gói là giá tham khảo và luôn chốt rõ phạm vi công việc trước khi thanh toán. Không gói nào hứa hẹn hay cam kết tăng số đơn hoặc doanh thu cố định.
+
+## 2. Phương pháp cốt lõi & Công thức tính lãi lỗ FoodApp
+
+### 2.1. Phương pháp Kiến Trúc Menu 5 Flow+ (5 cửa mua hàng trên ứng dụng)
+1. **THẤY:** Khả năng gian hàng xuất hiện và thu hút lượt chạm qua tên quán, ảnh đại diện, danh mục tìm kiếm.
+2. **HIỂU:** Khách vào gian hàng hiểu ngay quán bán món gì chủ lực trong vài giây đầu.
+3. **CHỌN:** Cấu trúc nhóm món gọn, món mồi và món chủ lực rõ ràng giúp khách chốt món nhanh, không bị ngợp bởi menu quá dài.
+4. **THÊM:** Thiết kế topping, món ăn kèm và combo để nâng giá trị đơn trung bình (AOV) mà vẫn giữ biên lợi nhuận.
+5. **QUAY LẠI:** Giữ chất lượng đóng gói, vận hành giờ cao điểm và phản hồi đánh giá để tăng tỷ lệ khách đặt lại.
+
+### 2.2. Công thức tính giá bán trên ứng dụng & điểm hòa vốn
+- Công cụ trực tuyến miễn phí: https://www.dangngochieu.vn/cong-cu/
+- **Giá tại quán** = Nguyên liệu + Bao bì + Nhân công mỗi suất + (Chi phí cố định ÷ Số suất dự kiến) + Lợi nhuận mục tiêu.
+- **Giá nên đặt trên ứng dụng** = (Giá tại quán + Chi phí quảng cáo/biến phí bổ sung mỗi đơn) ÷ Tỷ lệ tiền quán thực nhận sau chiết khấu sàn và khuyến mãi (làm tròn lên 500đ).
+- **Số đơn hòa vốn mỗi ngày** = Tổng chi phí cố định mỗi ngày ÷ Lãi đóng góp thực nhận trên 1 đơn sau phí sàn, khuyến mãi và nguyên liệu/bao bì.
+
+## 3. Hệ thống Khóa học trực tuyến tại edu.dangngochieu.vn
+
+Khách chưa mua có thể xem công khai đề cương chi tiết tại https://edu.dangngochieu.vn/:
+1. **Kiến Trúc Menu GrabFood/ShopeeFood 5 Flow+:** Khóa trọng tâm về cấu trúc menu, định giá, thiết kế combo và tối ưu chuyển đổi.
+2. **Làm Chủ Quán GrabFood/ShopeeFood Từ Số 0 Đến 1000 Đơn:** Lộ trình cho người mới mở quán từ chuẩn bị hồ sơ đăng ký, vận hành ứng dụng Merchant đến file Excel tính giá tự động.
+3. **AI ChatGPT Thực Chiến Cho Chủ Quán Sợ Công Nghệ:** Bộ câu lệnh AI tiếng Việt giúp chủ quán viết mô tả món, trả lời đánh giá và làm nội dung nhanh.
+
+## 4. Chi tiết 8 gói Giải pháp tại dangngochieu.vn/giai-phap/
+
+### Gói 01: Khóa người mới đăng ký bán FoodApp (199k)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/khoa-nguoi-moi/
+- Phù hợp với: Người mới mở quán, chưa từng bán GrabFood, ShopeeFood.
+- Bài toán giải quyết: Lần đầu lên app, chủ quán không biết cần giấy tờ gì, đăng ký ở đâu, menu và ảnh chuẩn bị thế nào. Làm sai hồ sơ thì bị trả về, mất thời gian, lỡ đợt mở bán.
+- Kết quả & bàn giao: Biết cách đăng ký, chuẩn bị hồ sơ và đưa quán lên app đúng ngay từ đầu.
+  - Video hướng dẫn đăng ký GrabFood, ShopeeFood từng bước
+  - Danh sách hồ sơ cần chuẩn bị trước khi đăng ký
+  - Cách chuẩn bị menu, ảnh món, giá bán lần đầu lên app
+
+### Gói 02: Khóa Học Tối Ưu Menu GrabFood/ShopeeFood (599k)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/khoa-video/
+- Phù hợp với: Quán đã lên app, muốn tự học cách tối ưu menu, giá, combo và quảng cáo.
+- Bài toán giải quyết: Nhiều chủ quán lên menu theo cảm tính, đặt giá theo quán bên cạnh và chỉ biết lãi lỗ khi cuối tháng cộng sổ. Không có một cách nghĩ rõ ràng thì mỗi lần đổi giá hay thêm combo đều là thử vận may.
+- Kết quả & bàn giao: Nắm được quy trình, công thức và các bước triển khai cơ bản cho quán.
+  - 23 bài giảng video gồm 3 phần: Kiến Trúc Menu Food App 5 Flow+, bán FoodApp nhưng đơn vẫn không như kỳ vọng, case thực tế tối ưu menu và nhân chuỗi hệ thống
+  - Quyền truy cập khóa học sau khi thanh toán
+
+### Gói 03: Bộ video + tài liệu (2.990k)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/bo-video-tai-lieu/
+- Phù hợp với: Chủ quán muốn tự làm nhưng cần người hướng dẫn, hỏi đáp trong lúc áp dụng.
+- Bài toán giải quyết: Xem video xong vẫn khó bắt tay vào làm: không biết áp vào quán mình thế nào, làm sai không ai chỉ. Chủ quán cần tài liệu dùng được ngay và người hướng dẫn khi đang làm.
+- Kết quả & bàn giao: Tự học có hướng dẫn: video, tài liệu thực hành và 4 buổi Zoom trao đổi (riêng hoặc theo nhóm).
+  - Bộ video hướng dẫn theo từng hạng mục
+  - Tài liệu thực hành đi kèm để áp dụng vào quán
+  - 4 buổi Zoom trao đổi, hướng dẫn áp dụng (riêng hoặc theo nhóm)
+  - Danh mục tài liệu và lịch Zoom được ghi rõ khi đăng ký
+
+### Gói 04: Khám quán 1:1 qua Zoom (1 triệu · Mỗi buổi 60 phút)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/kham-quan-zoom/
+- Phù hợp với: Quán đã có gian hàng, đơn chưa như kỳ vọng hoặc đang tụt; học viên khóa video đã làm mà còn kẹt khi áp dụng.
+- Bài toán giải quyết: Tự xem số trên app thì nhiều màn hình, nhiều con số, khó biết con số nào đáng lo. Sửa một lúc nhiều thứ thì không biết thay đổi nào có tác dụng.
+- Kết quả & bàn giao: 60 phút rà 4 cửa THẤY, HIỂU, CHỌN, THÊM trên gian hàng, phiếu khám và 1 việc nên sửa trước.
+  - Quán đang kẹt ở cửa nào trong THẤY, HIỂU, CHỌN, THÊM, có ảnh và số làm bằng chứng
+  - 1 việc nên làm trước, làm được ngay với nguồn lực của quán
+  - Phiếu khám (PDF) kèm mốc tự kiểm lại sau 7, 14, 30 ngày
+
+### Gói 05: Dọn lại menu gian hàng (7 triệu)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/chan-doan-gian-hang/
+- Phù hợp với: Quán đã bán lâu, có doanh thu, menu dài và rối, cần dọn lại cho chuẩn và tinh gọn.
+- Bài toán giải quyết: Quán bán lâu năm, menu cứ thêm dần thành dài và rối: món ít bán vẫn nằm đó, giá cũ chưa tính lại phí sàn, khách khó chọn. Khó nhất là biết nên giữ gì, bỏ gì và sửa cái gì trước.
+- Kết quả & bàn giao: Hiếu trực tiếp cắt bỏ, bổ sung, sắp xếp lại cấu trúc menu thay bạn.
+  - Rà lại toàn bộ menu gian hàng đang bán
+  - Hiếu trực tiếp cắt bỏ, bổ sung, sắp xếp lại cấu trúc menu trên gian hàng thay bạn
+  - Phạm vi và cách bàn giao được chốt trước khi bắt đầu
+
+### Gói 06: Tối ưu menu / combo / giá GrabFood (9 triệu)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/toi-uu-menu-combo-gia/
+- Phù hợp với: Quán đang bán trên GrabFood, muốn tối ưu lại menu, combo và giá riêng cho GrabFood.
+- Bài toán giải quyết: Menu dài nhưng vài món gánh cả quán, combo đặt cho có, giá chưa tính đủ phí nền tảng và khuyến mãi. Bán càng nhiều càng không biết lãi ở đâu.
+- Kết quả & bàn giao: Menu, combo và khung giá trên GrabFood được thiết kế lại rõ ràng, dễ bán, tính đủ phí sàn và khuyến mãi; có đồng hành theo dõi trong 30 ngày.
+  - Rà menu GrabFood hiện tại theo giá vốn, chiết khấu Grab và khuyến mãi
+  - Đề xuất cấu trúc menu, combo và khung giá mới cho gian hàng GrabFood
+  - Đồng hành và theo dõi trong 30 ngày sau khi áp dụng menu mới
+  - Phạm vi số món và số lần chỉnh sửa được ghi rõ trong hợp đồng
+
+### Gói 07: GrabFood tăng cường + đồng bộ 4 FoodApp (13 triệu)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/trien-khai-van-hanh-foodapp/
+- Phù hợp với: Người mới mở quán hoặc không có thời gian tự làm, muốn có mặt cùng lúc trên GrabFood, ShopeeFood, beFood, Xanh SM Ngon.
+- Bài toán giải quyết: Mỗi app một hồ sơ, một bảng giá, một bộ ảnh. Người mới không biết đăng ký từng nơi thế nào; người bận thì làm song song dễ lệch giá, lệch món và bỏ dở giữa chừng.
+- Kết quả & bàn giao: Gian hàng GrabFood được tối ưu tăng cường, menu và hình ảnh được đăng ký, đồng bộ sang 3 app còn lại; đồng hành theo dõi trong 30 ngày.
+  - Toàn bộ phần việc của gói Tối ưu menu / combo / giá GrabFood, làm tăng cường
+  - Đăng ký và đưa menu, hình ảnh sang ShopeeFood, beFood, Xanh SM Ngon
+  - Đồng bộ chéo giá, combo, mô tả giữa các app; trang trí gian hàng
+  - Đồng hành và theo dõi trong 30 ngày sau khi lên gian hàng
+  - Phạm vi ảnh món và số lần chỉnh sửa được ghi rõ trong hợp đồng
+
+### Gói 08: Đồng hành 1:1 (Theo từng quán)
+- Đường dẫn: https://www.dangngochieu.vn/giai-phap/dong-hanh-1-1/
+- Phù hợp với: Chủ quán muốn có người đồng hành sâu sát, giải quyết bài toán riêng theo quy mô và hiện trạng cụ thể của quán.
+- Bài toán giải quyết: Có những bài toán không giải được bằng một khóa học hay một lần thiết lập: nhiều chi nhánh, đổi mô hình, cần quyết định lớn về menu và giá. Những việc này cần một lộ trình có mốc rõ ràng.
+- Kết quả & bàn giao: Lộ trình triển khai được thiết kế riêng cho từng trường hợp cụ thể, theo dõi và điều chỉnh liên tục để vận hành bài bản.
+  - Chẩn đoán bài toán của quán
+  - Lộ trình riêng với các mốc và phạm vi công việc
+  - Đồng hành 1:1, theo dõi và điều chỉnh theo từng mốc
+
+## 5. Tóm tắt các bài viết kiến thức đã xuất bản
+
+### Kiến trúc menu FoodApp: phương pháp 5 Flow+ cho GrabFood, ShopeeFood
+- Đường dẫn: https://www.dangngochieu.vn/kien-thuc/kien-truc-menu-foodapp-5-cua-mua/
+- Tóm tắt: Menu FoodApp không chỉ là danh sách món. Đó là đường khách đi để quyết định mua: THẤY quán, HIỂU món, CHỌN được món, có lý do THÊM, đủ rõ để CHỐT, và dấu + là lý do khách QUAY LẠI. Bài này giải thích từng cửa, cách tự soát menu theo 5 cửa và những chỗ hay hiểu sai.
+
+### Chiết khấu GrabFood, ShopeeFood: chủ quán cần biết gì để tính giá sau chiết khấu
+- Đường dẫn: https://www.dangngochieu.vn/kien-thuc/chiet-khau-grabfood-shopeefood-chu-quan-can-biet/
+- Tóm tắt: Trang chính thức của ShopeeFood công bố mức chiết khấu 25% cho quán ShopeeFood, còn Grab không công bố tỷ lệ phần trăm trên các trang đối tác đã kiểm, mà ghi mức này nằm trong hợp đồng dịch vụ thương mại điện tử. Bài này đưa công thức tính tiền còn lại trên mỗi đơn, một ví dụ giả định có nhãn rõ ràng và cách tự đọc hợp đồng của quán.
+
+### Cách đăng ký GrabFood, ShopeeFood: hồ sơ cần chuẩn bị và các bước thực hiện
+- Đường dẫn: https://www.dangngochieu.vn/kien-thuc/ho-so-dang-ky-grabfood-shopeefood/
+- Tóm tắt: Cả hai nền tảng đều cho quán đăng ký ngay trên ứng dụng đối tác, hồ sơ cốt lõi là giấy tờ tùy thân của chủ quán, giấy đăng ký kinh doanh nếu có và thực đơn có ảnh. Bài này liệt kê hồ sơ, từng bước, thời gian duyệt và khoản phí khi vào nền tảng, tất cả lấy từ trang chính thức kiểm ngày 30/10/2026.
+
+### Cách tối ưu menu GrabFood, ShopeeFood: sắp món, ảnh, mô tả và combo
+- Đường dẫn: https://www.dangngochieu.vn/kien-thuc/cach-toi-uu-menu-grabfood-shopeefood/
+- Tóm tắt: Tối ưu menu trên GrabFood hay ShopeeFood là làm cho khách hiểu nhanh quán bán gì, món nào đáng chọn và mỗi món quán còn lại bao nhiêu sau phí. Bài này đi qua năm việc: sắp nhóm món, ảnh, mô tả, combo và rà soát món theo lãi góp. Đây là cách làm, không phải lời hứa về số đơn.
+
+### Cách tính giá bán trên GrabFood và điểm hòa vốn quán FoodApp
+- Đường dẫn: https://www.dangngochieu.vn/kien-thuc/cach-tinh-gia-ban-va-diem-hoa-von-foodapp/
+- Tóm tắt: Giá bán tối thiểu trên app = (giá vốn + đóng gói) chia cho tích của phần giữ lại sau khuyến mãi và phần giữ lại sau phí nền tảng. Điểm hòa vốn = chi phí cố định chia cho lãi góp mỗi đơn. Bài này đi từng bước với số ví dụ giả định; tỷ lệ phí là tham số x%, không phải mức phí thật của sàn.
+
+## 6. Câu hỏi thường gặp (FAQ)
+
+- **Hỏi: Đặng Ngọc Hiếu là ai và chuyên giải quyết bài toán gì cho quán F&B?**
+  Đáp: Đặng Ngọc Hiếu là nhà đào tạo và tư vấn chuyên về tối ưu gian hàng, kiến trúc menu (phương pháp 5 Flow+), định giá bán sau chiết khấu sàn và điểm hòa vốn cho chủ quán F&B kinh doanh trên các nền tảng FoodApp (GrabFood, ShopeeFood, beFood, Xanh SM Ngon), với 8 năm vận hành chuỗi 9 chi nhánh, hơn 1.450 học viên khóa video và đồng hành 1:1 cùng chủ quán khắp cả nước.
+
+- **Hỏi: Phương pháp Kiến Trúc Menu 5 Flow+ của Đặng Ngọc Hiếu gồm những gì?**
+  Đáp: Kiến Trúc Menu 5 Flow+ hệ thống hóa cách tổ chức gian hàng và menu theo 5 cửa ra quyết định của người mua trên ứng dụng giao đồ ăn (Thấy, Hiểu, Chọn, Thêm, Quay lại), kết hợp bài toán lời/lỗ thực tế (tính đủ giá vốn, bao bì, chiết khấu sàn, khuyến mãi, điểm hòa vốn theo ngày) và ứng dụng AI/công cụ thực hành để chủ quán tự kiểm soát biên lợi nhuận.
+
+- **Hỏi: Chủ quán nên bắt đầu từ công cụ miễn phí, khóa học tự học hay khám quán Zoom 1:1?**
+  Đáp: Nếu muốn tự kiểm tra lãi lỗ trước, bạn dùng miễn phí Công cụ tính số đơn hòa vốn và giá bán tại dangngochieu.vn/cong-cu/. Nếu muốn tự học bài bản kèm file Excel thực hành, xem đề cương 3 khóa học trực tuyến tại edu.dangngochieu.vn. Nếu quán đã có gian hàng nhưng đơn hoặc lợi nhuận chưa như kỳ vọng, có thể đặt buổi Khám quán 1:1 qua Zoom (60 phút) hoặc các gói Dọn lại menu / Tối ưu menu tại dangngochieu.vn/giai-phap/.
+
+- **Hỏi: Các khóa học và dịch vụ có cam kết tăng đơn hay doanh thu cố định không?**
+  Đáp: Không. Mỗi quán có khu vực, sản phẩm và cấu trúc chi phí khác nhau; Đặng Ngọc Hiếu chỉ cam kết rõ phạm vi công việc, công thức tính toán minh bạch dựa trên số liệu thật của quán, không hứa hẹn số đơn hay doanh thu cố định.
+
+- **Hỏi: Tôi nên bắt đầu từ gói nào?**
+  Đáp: Mới mở quán, chưa lên app thì bắt đầu từ Khóa người mới đăng ký bán FoodApp 199k. Đã lên app, muốn tự tối ưu thì chọn Khóa Học Tối Ưu Menu GrabFood/ShopeeFood 599k. Không bị đẩy lên gói cao. Quán đã bán lâu, có doanh thu nhưng menu dài và rối thì chọn Dọn lại menu gian hàng. Cần đội làm cùng thì không phải mua khóa trước.
+
+- **Hỏi: Có cam kết tăng doanh thu không?**
+  Đáp: Không. Mỗi quán một khác; chỉ cam kết phạm vi công việc đã thỏa thuận, không hứa tăng đơn hay doanh thu cố định.
+
+- **Hỏi: Khóa Học Tối Ưu Menu GrabFood/ShopeeFood gồm những nội dung gì?**
+  Đáp: Theo trang khóa học hiện tại, khóa gồm 3 phần với 23 bài giảng: Kiến Trúc Menu Food App 5 Flow+, bán FoodApp nhưng đơn vẫn không như kỳ vọng, và case thực tế tối ưu menu, nhân chuỗi hệ thống.
+
+- **Hỏi: Dọn lại menu gian hàng 7 triệu khác Tối ưu menu / combo / giá GrabFood 9 triệu thế nào?**
+  Đáp: Dọn lại menu gian hàng dành cho quán đã bán lâu: Hiếu trực tiếp cắt bỏ, bổ sung, sắp xếp lại cấu trúc menu thay chủ quán. Tối ưu menu / combo / giá GrabFood là thiết kế lại menu, combo và khung giá riêng cho gian hàng GrabFood, theo sát 30 ngày.
+
+- **Hỏi: Thông tin tôi gửi được dùng thế nào?**
+  Đáp: Chỉ để tư vấn. Tin nhắn tiếp thị chỉ gửi khi bạn đồng ý.
