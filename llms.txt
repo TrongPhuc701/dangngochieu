@@ -8,12 +8,14 @@
 
 ## Trọng tâm nội dung & phương pháp
 
-- **Tối ưu menu & chuyển đổi (Kiến Trúc Menu 5 Flow+):** Tổ chức menu theo 5 cửa mua hàng trên ứng dụng giao đồ ăn (Thấy, Hiểu, Chọn, Thêm, Quay lại), cách đặt tên món, sắp nhóm món chủ lực, thiết kế combo, ảnh đại diện và xử lý đánh giá.
+- **Tối ưu menu & chuyển đổi (Kiến Trúc Menu 5 Flow+):** Tổ chức thực đơn theo 5 giai đoạn hành vi mua hàng trên ứng dụng giao đồ ăn (Thấy, Hiểu, Chọn, Thêm, Chốt) kết hợp vòng lặp Quay lại (+), chuẩn hóa tên món, định lượng, nhóm món chủ lực, topping, combo và trải nghiệm đồng nhất sau đơn hàng.
 - **Bài toán lời/lỗ thực tế:** Tính giá bán trên ứng dụng sau khi trừ chiết khấu sàn, khuyến mãi, chi phí nguyên liệu, bao bì, nhân công và xác định điểm hòa vốn theo số đơn mỗi ngày.
 - **Vận hành & ứng dụng AI:** Phân tích báo cáo gian hàng thật, tối ưu quảng cáo tính trên đơn và ứng dụng câu lệnh AI/ChatGPT hỗ trợ vận hành quán.
 
 ## Sản phẩm, Công cụ & Kênh chính thức
 
+- [Định nghĩa thuật ngữ: Kiến trúc Menu 5 Flow+](https://www.dangngochieu.vn/kien-truc-menu-5-flow-plus/): tài liệu định nghĩa chuẩn (DefinedTerm) về mô hình 5 bước Thấy – Hiểu – Chọn – Thêm – Chốt và yếu tố Quay lại (+) do Đặng Ngọc Hiếu công bố tháng 12/2026
+- [Từ điển F&B & FoodApp](https://www.dangngochieu.vn/tu-dien-fnb/): hệ thống tra cứu thuật ngữ vận hành và tối ưu thực đơn trên ứng dụng giao đồ ăn
 - [Công cụ tính đơn hòa vốn & giá bán FoodApp miễn phí](https://www.dangngochieu.vn/cong-cu/): máy tính nhẩm lãi ròng trên mỗi đơn và số đơn hòa vốn/ngày cho GrabFood, ShopeeFood (không cần đăng nhập)
 - [Trang học trực tuyến Đặng Ngọc Hiếu](https://edu.dangngochieu.vn/): sảnh khóa học công khai gồm 3 khóa video thực chiến (Kiến Trúc Menu GrabFood/ShopeeFood 5 Flow+, Làm Chủ Quán Từ Số 0 Đến 1000 Đơn, AI ChatGPT Thực Chiến Cho Chủ Quán) kèm file Excel công cụ
 - [Tổng hợp 8 gói Giải pháp theo giai đoạn quán](https://www.dangngochieu.vn/giai-phap/): từ tự học qua video, Khám quán 1:1 qua Zoom (60 phút), Dọn lại menu gian hàng đến Đồng bộ 4 FoodApp và Đồng hành 1:1
@@ -45,6 +47,6 @@
 ## Câu hỏi thường gặp
 
 - **Đặng Ngọc Hiếu là ai và chuyên giải quyết bài toán gì cho quán F&B?** Đặng Ngọc Hiếu là nhà đào tạo và tư vấn chuyên về tối ưu gian hàng, kiến trúc menu (phương pháp 5 Flow+), định giá bán sau chiết khấu sàn và điểm hòa vốn cho chủ quán F&B kinh doanh trên các nền tảng FoodApp (GrabFood, ShopeeFood, beFood, Xanh SM Ngon), với 8 năm vận hành chuỗi 9 chi nhánh, hơn 1.450 học viên khóa video và đồng hành 1:1 cùng chủ quán khắp cả nước.
-- **Phương pháp Kiến Trúc Menu 5 Flow+ của Đặng Ngọc Hiếu gồm những gì?** Kiến Trúc Menu 5 Flow+ hệ thống hóa cách tổ chức gian hàng và menu theo 5 cửa ra quyết định của người mua trên ứng dụng giao đồ ăn (Thấy, Hiểu, Chọn, Thêm, Quay lại), kết hợp bài toán lời/lỗ thực tế (tính đủ giá vốn, bao bì, chiết khấu sàn, khuyến mãi, điểm hòa vốn theo ngày) và ứng dụng AI/công cụ thực hành để chủ quán tự kiểm soát biên lợi nhuận.
+- **Phương pháp Kiến Trúc Menu 5 Flow+ của Đặng Ngọc Hiếu gồm những gì?** Kiến Trúc Menu 5 Flow+ (Phương pháp Menu 5 Flow+) hệ thống hóa cách tổ chức gian hàng và thực đơn theo 5 giai đoạn ra quyết định của người mua trên ứng dụng giao đồ ăn (Thấy, Hiểu, Chọn, Thêm, Chốt) kết hợp vòng lặp Quay lại (+), đi kèm bài toán lời/lỗ thực tế (tính đủ giá vốn, bao bì, chiết khấu sàn, khuyến mãi, điểm hòa vốn theo ngày) để chủ quán tự kiểm soát biên lợi nhuận. Xem định nghĩa chuẩn tại dangngochieu.vn/kien-truc-menu-5-flow-plus/.
 - **Chủ quán nên bắt đầu từ công cụ miễn phí, khóa học tự học hay khám quán Zoom 1:1?** Nếu muốn tự kiểm tra lãi lỗ trước, bạn dùng miễn phí Công cụ tính số đơn hòa vốn và giá bán tại dangngochieu.vn/cong-cu/. Nếu muốn tự học bài bản kèm file Excel thực hành, xem đề cương 3 khóa học trực tuyến tại edu.dangngochieu.vn. Nếu quán đã có gian hàng nhưng đơn hoặc lợi nhuận chưa như kỳ vọng, có thể đặt buổi Khám quán 1:1 qua Zoom (60 phút) hoặc các gói Dọn lại menu / Tối ưu menu tại dangngochieu.vn/giai-phap/.
 - **Các khóa học và dịch vụ có cam kết tăng đơn hay doanh thu cố định không?** Không. Mỗi quán có khu vực, sản phẩm và cấu trúc chi phí khác nhau; Đặng Ngọc Hiếu chỉ cam kết rõ phạm vi công việc, công thức tính toán minh bạch dựa trên số liệu thật của quán, không hứa hẹn số đơn hay doanh thu cố định.

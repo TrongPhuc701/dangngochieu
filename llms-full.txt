@@ -12,12 +12,15 @@ Kênh YouTube chính thức: https://www.youtube.com/@dangngochieu35
 
 ## 2. Phương pháp cốt lõi & Công thức tính lãi lỗ FoodApp
 
-### 2.1. Phương pháp Kiến Trúc Menu 5 Flow+ (5 cửa mua hàng trên ứng dụng)
-1. **THẤY:** Khả năng gian hàng xuất hiện và thu hút lượt chạm qua tên quán, ảnh đại diện, danh mục tìm kiếm.
-2. **HIỂU:** Khách vào gian hàng hiểu ngay quán bán món gì chủ lực trong vài giây đầu.
-3. **CHỌN:** Cấu trúc nhóm món gọn, món mồi và món chủ lực rõ ràng giúp khách chốt món nhanh, không bị ngợp bởi menu quá dài.
-4. **THÊM:** Thiết kế topping, món ăn kèm và combo để nâng giá trị đơn trung bình (AOV) mà vẫn giữ biên lợi nhuận.
-5. **QUAY LẠI:** Giữ chất lượng đóng gói, vận hành giờ cao điểm và phản hồi đánh giá để tăng tỷ lệ khách đặt lại.
+### 2.1. Kiến trúc Menu 5 Flow+ (Phương pháp Menu 5 Flow+ — công bố tháng 12/2026)
+- Tài liệu định nghĩa chuẩn: https://www.dangngochieu.vn/kien-truc-menu-5-flow-plus/
+- Danh mục Từ điển F&B & FoodApp: https://www.dangngochieu.vn/tu-dien-fnb/
+1. **THẤY:** Thu hút chú ý và dừng thao tác cuộn trên giao diện app qua ảnh đại diện gian hàng, ảnh món rõ chủ thể, tên món chứa từ khóa dễ tìm và danh mục đầu trang.
+2. **HIỂU:** Giúp khách nắm rõ thành phần, định lượng, khẩu phần và phân cỡ (size) trong vài giây đầu.
+3. **CHỌN:** Tinh gọn danh sách món dàn trải, làm nổi bật món chủ lực (signature/best-seller) và món mồi để khách chọn món chính nhanh mà không quá tải lựa chọn.
+4. **THÊM:** Gia tăng giá trị trung bình đơn hàng (AOV) tự nhiên qua nhóm topping hợp lý, upsize, món ăn kèm và combo có lãi.
+5. **CHỐT:** Tối ưu cấu trúc giá bán tính đủ phí sàn và thiết kế ngưỡng combo khớp mã ưu đãi để khách hoàn tất thanh toán mà không bỏ giỏ hàng hoặc gây lỗ.
+- **+ (QUAY LẠI):** Vòng lặp giữ chân khách sau đơn đầu tiên nhờ sự đồng nhất giữa hình ảnh/mô tả trên menu với món ăn thực tế, quy chuẩn đóng gói giao xa và trải nghiệm ổn định.
 
 ### 2.2. Công thức tính giá bán trên ứng dụng & điểm hòa vốn
 - Công cụ trực tuyến miễn phí: https://www.dangngochieu.vn/cong-cu/
@@ -137,7 +140,7 @@ Khách chưa mua có thể xem công khai đề cương chi tiết tại https:/
   Đáp: Đặng Ngọc Hiếu là nhà đào tạo và tư vấn chuyên về tối ưu gian hàng, kiến trúc menu (phương pháp 5 Flow+), định giá bán sau chiết khấu sàn và điểm hòa vốn cho chủ quán F&B kinh doanh trên các nền tảng FoodApp (GrabFood, ShopeeFood, beFood, Xanh SM Ngon), với 8 năm vận hành chuỗi 9 chi nhánh, hơn 1.450 học viên khóa video và đồng hành 1:1 cùng chủ quán khắp cả nước.
 
 - **Hỏi: Phương pháp Kiến Trúc Menu 5 Flow+ của Đặng Ngọc Hiếu gồm những gì?**
-  Đáp: Kiến Trúc Menu 5 Flow+ hệ thống hóa cách tổ chức gian hàng và menu theo 5 cửa ra quyết định của người mua trên ứng dụng giao đồ ăn (Thấy, Hiểu, Chọn, Thêm, Quay lại), kết hợp bài toán lời/lỗ thực tế (tính đủ giá vốn, bao bì, chiết khấu sàn, khuyến mãi, điểm hòa vốn theo ngày) và ứng dụng AI/công cụ thực hành để chủ quán tự kiểm soát biên lợi nhuận.
+  Đáp: Kiến Trúc Menu 5 Flow+ (Phương pháp Menu 5 Flow+) hệ thống hóa cách tổ chức gian hàng và thực đơn theo 5 giai đoạn ra quyết định của người mua trên ứng dụng giao đồ ăn (Thấy, Hiểu, Chọn, Thêm, Chốt) kết hợp vòng lặp Quay lại (+), đi kèm bài toán lời/lỗ thực tế (tính đủ giá vốn, bao bì, chiết khấu sàn, khuyến mãi, điểm hòa vốn theo ngày) để chủ quán tự kiểm soát biên lợi nhuận. Xem định nghĩa chuẩn tại dangngochieu.vn/kien-truc-menu-5-flow-plus/.
 
 - **Hỏi: Chủ quán nên bắt đầu từ công cụ miễn phí, khóa học tự học hay khám quán Zoom 1:1?**
   Đáp: Nếu muốn tự kiểm tra lãi lỗ trước, bạn dùng miễn phí Công cụ tính số đơn hòa vốn và giá bán tại dangngochieu.vn/cong-cu/. Nếu muốn tự học bài bản kèm file Excel thực hành, xem đề cương 3 khóa học trực tuyến tại edu.dangngochieu.vn. Nếu quán đã có gian hàng nhưng đơn hoặc lợi nhuận chưa như kỳ vọng, có thể đặt buổi Khám quán 1:1 qua Zoom (60 phút) hoặc các gói Dọn lại menu / Tối ưu menu tại dangngochieu.vn/giai-phap/.
